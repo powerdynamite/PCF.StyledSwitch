@@ -82,6 +82,7 @@ This is a **separate control** (namespace `PcfRevamp`), so it can be installed n
 
 ## Testing notes
 - Unit tests cover colour and image parsing and the label rules (`npm test`).
+- Storybook (`npm run storybook`) has stories for the default look, the temperature example from the original, check icons and the day and night look.
 - The local test harness (`npm start`) ships Fluent UI 9.4, which predates the switch's **Size** property, so *Small* only shows in Power Apps itself.
 
 ## Build
@@ -93,6 +94,7 @@ npm install
 npm run build      # build the control
 npm start          # open the test harness at http://localhost:8181
 npm test           # unit tests
+npm run storybook  # stories at http://localhost:6006
 ```
 
 Package a solution:
